@@ -1,0 +1,22 @@
+[
+  {
+    "reference": "numpy-cpu",
+    "backend": "opencv-cpu",
+    "overlay": {
+      "mae": 2.604166666666667e-05,
+      "rmse": 0.005103103630798288,
+      "max_abs_diff": 1,
+      "pct_pixels_equal": 99.99739583333334,
+      "psnr_db": 93.9741158523544,
+      "identical": false
+    },
+    "edges": {
+      "mae": 3.90625e-05,
+      "rmse": 0.00625,
+      "max_abs_diff": 1,
+      "pct_pixels_equal": 99.99609375,
+      "psnr_db": 92.21320326179759,
+      "identical": false
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Edge detection: image (opencv-cpu)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "edge_detection",
+      "args": ["image", "--backend", "opencv-cpu"],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Edge detection: hardware info",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "edge_detection",
+      "args": ["info"],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run all tests",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_tests.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}

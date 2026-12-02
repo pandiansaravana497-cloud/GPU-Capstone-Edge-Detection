@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-02T12:09:50",
+  "tests_run": 72,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [
+    {
+      "test": "test_real_gpu_output_matches_cpu (tests.test_gpu_availability.GpuAvailabilityTests.test_real_gpu_output_matches_cpu)",
+      "reason": "No OpenCL GPU on this machine"
+    }
+  ],
+  "passed": true
+}

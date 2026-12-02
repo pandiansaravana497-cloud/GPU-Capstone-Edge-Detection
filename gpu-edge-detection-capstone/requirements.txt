@@ -1,0 +1,6 @@
+# Packages needed to run the project (installed automatically by setup.bat).
+# The standard OpenCV wheel is built with OpenCL support; whether OpenCL can actually use your
+# GPU depends on your graphics driver. Run "python -m edge_detection info" to see.
+numpy>=1.26
+opencv-python>=4.9
+matplotlib>=3.8

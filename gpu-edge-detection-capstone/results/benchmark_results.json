@@ -1,0 +1,368 @@
+{
+  "system": {
+    "timestamp": "2026-12-02T12:09:51",
+    "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count_logical": 1,
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "gpu_report": {
+      "system_gpus": [],
+      "cuda": {
+        "nvidia_smi_found": false,
+        "nvidia_gpus": [],
+        "nvcc_found": false,
+        "opencv_cuda_devices": 0,
+        "cuda_available": false,
+        "reason": "No NVIDIA GPU detected (nvidia-smi not found or reported no device)."
+      },
+      "opencl": {
+        "opencv_version": "5.0.0",
+        "opencv_has_opencl": false,
+        "opencl_enabled": false,
+        "device_name": null,
+        "vendor": null,
+        "device_type": null,
+        "driver_version": null,
+        "is_gpu": false,
+        "reason": "OpenCV reports no usable OpenCL runtime (no OpenCL driver found, or this OpenCV build has no OpenCL support)."
+      },
+      "gpu_backend_available": false,
+      "cuda_reference_buildable": false
+    }
+  },
+  "settings": {
+    "repeats": 7,
+    "warmup": 2,
+    "sizes": [
+      [
+        320,
+        240
+      ],
+      [
+        640,
+        480
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "video_max_frames": null
+  },
+  "skipped_backends": [
+    {
+      "name": "opencv-opencl",
+      "kind": "gpu",
+      "reason": "OpenCV reports no usable OpenCL runtime (no OpenCL driver found, or this OpenCV build has no OpenCL support)."
+    }
+  ],
+  "image": [
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 320,
+      "height": 240,
+      "megapixels": 0.0768,
+      "repeats": 7,
+      "median_ms": 3.0964640000004096,
+      "mean_ms": 3.088487857142917,
+      "min_ms": 3.0281270000003246,
+      "max_ms": 3.143940999999817,
+      "std_ms": 0.035926162680829536,
+      "mpix_per_s": 24.80248438218233,
+      "traced_peak_mb": 4.6902008056640625
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 320,
+      "height": 240,
+      "megapixels": 0.0768,
+      "repeats": 7,
+      "median_ms": 1.4757610000000199,
+      "mean_ms": 1.4669165714285957,
+      "min_ms": 1.402362999999962,
+      "max_ms": 1.5133440000001386,
+      "std_ms": 0.04113902795187011,
+      "mpix_per_s": 52.04094700971157,
+      "traced_peak_mb": 6.15386962890625
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 640,
+      "height": 480,
+      "megapixels": 0.3072,
+      "repeats": 7,
+      "median_ms": 21.4536940000003,
+      "mean_ms": 21.513481571428564,
+      "min_ms": 21.35177999999982,
+      "max_ms": 21.804511000000026,
+      "std_ms": 0.17021185471466083,
+      "mpix_per_s": 14.319212346367747,
+      "traced_peak_mb": 18.75255584716797
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 640,
+      "height": 480,
+      "megapixels": 0.3072,
+      "repeats": 7,
+      "median_ms": 6.650318000000155,
+      "mean_ms": 6.633374857142867,
+      "min_ms": 6.486647000000012,
+      "max_ms": 6.841545999999976,
+      "std_ms": 0.11232314697768883,
+      "mpix_per_s": 46.19327978000342,
+      "traced_peak_mb": 24.61083984375
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "megapixels": 0.9216,
+      "repeats": 7,
+      "median_ms": 82.8966320000002,
+      "mean_ms": 82.77071771428574,
+      "min_ms": 80.54323899999983,
+      "max_ms": 84.17719400000001,
+      "std_ms": 1.1318765041798082,
+      "mpix_per_s": 11.117460115870545,
+      "traced_peak_mb": 56.25255584716797
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "megapixels": 0.9216,
+      "repeats": 7,
+      "median_ms": 37.65125299999994,
+      "mean_ms": 37.785102428571356,
+      "min_ms": 37.09471099999995,
+      "max_ms": 38.5909179999997,
+      "std_ms": 0.4409760156871425,
+      "mpix_per_s": 24.477273040554625,
+      "traced_peak_mb": 73.82958984375
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1920,
+      "height": 1080,
+      "megapixels": 2.0736,
+      "repeats": 7,
+      "median_ms": 176.67131400000002,
+      "mean_ms": 177.46585657142842,
+      "min_ms": 174.0761949999996,
+      "max_ms": 181.80328299999982,
+      "std_ms": 2.801541720637163,
+      "mpix_per_s": 11.73704973972175,
+      "traced_peak_mb": 126.56505584716797
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1920,
+      "height": 1080,
+      "megapixels": 2.0736,
+      "repeats": 7,
+      "median_ms": 80.60179500000064,
+      "mean_ms": 84.4879111428571,
+      "min_ms": 76.86748300000002,
+      "max_ms": 101.95150799999996,
+      "std_ms": 8.5347696920196,
+      "mpix_per_s": 25.726474205692117,
+      "traced_peak_mb": 166.11474609375
+    }
+  ],
+  "stages": [
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "convert_to_float",
+      "median_ms": 3.0639780000001338
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "grayscale",
+      "median_ms": 4.4664980000002075
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "gaussian",
+      "median_ms": 12.304276000000058
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "sobel",
+      "median_ms": 17.15193799999959
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "thicken",
+      "median_ms": 18.115992999999442
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "overlay",
+      "median_ms": 14.264941999999614
+    },
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "convert_to_uint8",
+      "median_ms": 8.581161000000392
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "convert_to_float",
+      "median_ms": 2.774354999999673
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "grayscale",
+      "median_ms": 1.0377030000006116
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "gaussian",
+      "median_ms": 0.9909499999993798
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "sobel",
+      "median_ms": 6.480531999999428
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "thicken",
+      "median_ms": 4.966480999999412
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "overlay",
+      "median_ms": 17.44854100000026
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "stage": "convert_to_uint8",
+      "median_ms": 1.4449270000005399
+    }
+  ],
+  "video": [
+    {
+      "backend": "numpy-cpu",
+      "kind": "cpu",
+      "frames": 45,
+      "width": 640,
+      "height": 360,
+      "source_fps": 30.0,
+      "total_s": 0.5792304800000005,
+      "read_ms_per_frame": 0.5739101111110954,
+      "compute_ms_per_frame": 11.028876422222172,
+      "write_ms_per_frame": 1.26101813333332,
+      "incl_io_ms_per_frame": 12.871788444444457,
+      "fps_incl_io": 77.68928182094278,
+      "fps_compute_only": 90.67106763342565,
+      "output": "/home/claude/gpu-edge-detection-capstone/results/videos/video_numpy-cpu.avi"
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "frames": 45,
+      "width": 640,
+      "height": 360,
+      "source_fps": 30.0,
+      "total_s": 0.2527165199999999,
+      "read_ms_per_frame": 0.523208333333495,
+      "compute_ms_per_frame": 3.789782888888856,
+      "write_ms_per_frame": 1.29618351111114,
+      "incl_io_ms_per_frame": 5.615922666666664,
+      "fps_incl_io": 178.06513005164845,
+      "fps_compute_only": 263.86735845260904,
+      "output": "/home/claude/gpu-edge-detection-capstone/results/videos/video_opencv-cpu.avi"
+    }
+  ],
+  "speedups_vs_numpy": [
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 320,
+      "height": 240,
+      "speedup": 2.0982150903841257
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 640,
+      "height": 480,
+      "speedup": 3.225965134298811
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1280,
+      "height": 720,
+      "speedup": 2.201696501309009
+    },
+    {
+      "backend": "opencv-cpu",
+      "kind": "cpu",
+      "width": 1920,
+      "height": 1080,
+      "speedup": 2.191902971887892
+    }
+  ],
+  "process_peak_mb_at_end": 315.12890625,
+  "quick_mode": false
+}

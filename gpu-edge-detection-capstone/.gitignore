@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# CUDA build output (bin/ itself is kept)
+bin/*
+!bin/.gitkeep
+!bin/README.txt
+# Large generated videos
+results/videos/

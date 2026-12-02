@@ -1,0 +1,3 @@
+backend,kind,frames,width,height,source_fps,total_s,read_ms_per_frame,compute_ms_per_frame,write_ms_per_frame,incl_io_ms_per_frame,fps_incl_io,fps_compute_only,output
+numpy-cpu,cpu,45,640,360,30.0,0.5792304800000005,0.5739101111110954,11.028876422222172,1.26101813333332,12.871788444444457,77.68928182094278,90.67106763342565,/home/claude/gpu-edge-detection-capstone/results/videos/video_numpy-cpu.avi
+opencv-cpu,cpu,45,640,360,30.0,0.2527165199999999,0.523208333333495,3.789782888888856,1.29618351111114,5.615922666666664,178.06513005164845,263.86735845260904,/home/claude/gpu-edge-detection-capstone/results/videos/video_opencv-cpu.avi

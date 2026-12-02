@@ -1,0 +1,15 @@
+backend,kind,width,height,stage,median_ms
+numpy-cpu,cpu,1280,720,convert_to_float,3.0639780000001338
+numpy-cpu,cpu,1280,720,grayscale,4.4664980000002075
+numpy-cpu,cpu,1280,720,gaussian,12.304276000000058
+numpy-cpu,cpu,1280,720,sobel,17.15193799999959
+numpy-cpu,cpu,1280,720,thicken,18.115992999999442
+numpy-cpu,cpu,1280,720,overlay,14.264941999999614
+numpy-cpu,cpu,1280,720,convert_to_uint8,8.581161000000392
+opencv-cpu,cpu,1280,720,convert_to_float,2.774354999999673
+opencv-cpu,cpu,1280,720,grayscale,1.0377030000006116
+opencv-cpu,cpu,1280,720,gaussian,0.9909499999993798
+opencv-cpu,cpu,1280,720,sobel,6.480531999999428
+opencv-cpu,cpu,1280,720,thicken,4.966480999999412
+opencv-cpu,cpu,1280,720,overlay,17.44854100000026
+opencv-cpu,cpu,1280,720,convert_to_uint8,1.4449270000005399
